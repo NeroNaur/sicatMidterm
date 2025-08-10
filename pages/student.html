@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<style>
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 30px 16px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.link-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+a {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #007BFF;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background .15s ease;
+}
+a:hover { background: #0056b3; }
+
+form {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+label { display: block; margin-top: 12px; font-weight: 600; color: #222; }
+input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+}
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 16px;
+  background: #28a745;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+input[type="submit"]:hover { background: #218838; }
+</style>
+
+<form action="/getStudent" method="GET">
+    <!-- StudentID NAME-->
+    <label for="id">Student ID:</label>
+    <input type="text" id="studentId" name="studentId">
+    <br />
+    
+    <!-- FIRST NAME -->
+    <label for="id">First Name:</label>
+    <input type="text" id="firstName" name="firstName">
+    <br />
+
+    <!-- LAST NAME-->
+    <label for="id">Last Name:</label>
+    <input type="text" id="lastName" name="lastName"/>
+    <br />
+
+    <!-- Section NAME-->
+    <label for="id">Section:</label>
+    <input type="text" id="section" name="section">
+    <br />
+    <input type="submit" value="Submit" />
+</form>
+
+<div class="link-container">
+    <!-- Link to Admin Page -->
+    <a href="/adminPage">Go to Admin Page</a>
+    <!-- Link to home Page -->
+    <a href="/homePage">Go to Home Page</a>
+</div>
